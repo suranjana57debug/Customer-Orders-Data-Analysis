@@ -1,0 +1,73 @@
+# Customer Orders Data Analysis
+
+## Project Overview
+
+This project focuses on cleaning, analysing and visualising a customer orders dataset using Python.
+
+The dataset initially contained inconsistencies, duplicate records, missing values and formatting issues. The goal was to transform the raw data into a structured dataset and extract meaningful business insights.
+
+## Objectives
+
+- Clean and standardise raw customer and order data.
+- Identify and handle duplicate records.
+- Detect and investigate missing and invalid values.
+- Perform Exploratory Data Analysis (EDA).
+- Analyse revenue and customer payment preferences.
+- Create visualisations to communicate business insights.
+
+## Tools & Technologies
+
+- Python
+- Pandas
+- Matplotlib
+- Jupyter Notebook
+
+## Project Workflow
+
+### 1. Data Exploration
+- Inspected dataset structure and dimensions.
+- Examined column names, data types and statistical summaries.
+- Identified data quality issues.
+
+### 2. Data Cleaning
+- Standardised customer names and state names.
+- Cleaned phone number formats.
+- Standardised payment methods.
+- Investigated duplicate records and removed one confirmed duplicate order.
+- Standardised order dates.
+- Checked quantity and price fields for missing or invalid values.
+- Retained and flagged a missing unit price rather than estimating an unsupported value.
+
+### 3. Exploratory Data Analysis
+- Calculated order-level sales.
+- Analysed revenue by product category.
+- Compared the number of orders across categories.
+- Examined customer payment preferences.
+
+### 4. Data Visualisation
+Created the following charts using Matplotlib:
+
+- Revenue by Product Category (Bar Chart)
+- Quantity by Product Category (Line Chart)
+- Customer Payment Method Preference (Pie Chart)
+
+## Key Business Insights
+
+- Electronics generated the highest recorded revenue.
+- Fashion received the highest number of orders.
+- UPI was the most preferred payment method.
+- Total recorded revenue was approximately ₹92,000.
+- One order in the Home category had a missing unit price, so its revenue could not be reliably calculated.
+
+## Project Files
+
+- `Customer_orders_data_analysis.ipynb` – Jupyter Notebook containing the data cleaning, analysis and visualisation process.
+- `cleaned_customer_orders.csv` – Cleaned dataset exported from Pandas.
+
+## Conclusion
+
+This project provided hands-on experience in data cleaning, preprocessing, exploratory data analysis and data visualisation using Python.
+
+It also demonstrated the importance of handling data quality issues before drawing meaningful business conclusions.
+
+**This is my first hands-on Data Analytics project, and an important step in my learning journey.**
