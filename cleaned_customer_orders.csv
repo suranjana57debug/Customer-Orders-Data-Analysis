@@ -1,0 +1,24 @@
+customer_id,customer_name,address,phone_number,state,order_date,product_category,quantity,unit_price_inr,payment_method,phone_status,price_status,total_sales,total_revenue
+C001,Aarav Sharma,"12 Park Street, Kolkata",9876543210,West Bengal,2026-01-05,Electronics,2,2499.0,UPI,Valid,Available,4998.0,92379.0
+C002,  Priya Sen ,"44 Lake Rd, Kolkata",9876543211,West Bengal,,Fashion,1,899.0,CARD,Valid,Available,899.0,92379.0
+C003,Rohan Das,"8 MG Road, Bengaluru",9876543212,Karnataka,,Electronics,1,15999.0,UPI,Valid,Available,15999.0,92379.0
+C004,Meera Iyer,"22 Anna Salai, Chennai",9876543213,Tamil Nadu,2026-01-08,Home,3,450.0,CASH,Valid,Available,1350.0,92379.0
+C005,Kabir Khan,"Sector 15, Gurugram",,Haryana,,Fashion,2,1299.0,CARD,Invalid,Available,2598.0,92379.0
+C006,Ananya Roy,"Salt Lake, Kolkata",9876543215,West Bengal,2026-01-10,Electronics,1,7999.0,UPI,Valid,Available,7999.0,92379.0
+C007,Vikram Patel,"Navrangpura, Ahmedabad",9876543216,Gujarat,2026-01-11,Grocery,5,120.0,CASH,Valid,Available,600.0,92379.0
+C008,Sara Thomas,"Kochi, Kerala",9876543217,Kerala,,Home,2,999.0,CARD,Valid,Available,1998.0,92379.0
+C009,Dev Malhotra,"Andheri West, Mumbai",9876543218,Maharashtra,2026-01-12,Fashion,1,2499.0,UPI,Valid,Available,2499.0,92379.0
+C010,Ishita Bose,"Ballygunge, Kolkata",9876543219,West Bengal,,Grocery,4,250.0,CASH,Valid,Available,1000.0,92379.0
+C011,Arjun Nair,"Indiranagar, Bengaluru",9876543220,Karnataka,2026-01-14,Electronics,1,18999.0,CARD,Valid,Available,18999.0,92379.0
+C012,Nisha Verma,"Civil Lines, Jaipur",9876543221,Rajasthan,2026-01-15,Fashion,2,1499.0,UPI,Valid,Available,2998.0,92379.0
+C014,Rahul Gupta,"Boring Road, Patna",9876543223,Bihar,2026-01-17,Grocery,-1,180.0,CASH,Valid,Available,-180.0,92379.0
+C015,Tanya Singh,"Indore, Madhya Pradesh",12345,Madhya Pradesh,,Fashion,1,999.0,CARD,Invalid,Available,999.0,92379.0
+C016,  Om Prakash,"Sector 22, Chandigarh",9876543225,Chandigarh,2026-01-19,home,2,,UPI,Valid,Missing,,92379.0
+C017,Diya Mukherjee,"Howrah, West Bengal",9876543226,West Bengal,2026-01-20,Grocery,3,150.0,UPI,Valid,Available,450.0,92379.0
+C018,Manav Joshi,"Thane, Mumbai",9876543227,Maharashtra,2026-01-21,Electronics,1,12999.0,CARD,Valid,Available,12999.0,92379.0
+C019,Pooja Reddy,"Hyderabad, Telangana",9876543228,Telangana,2026-01-22,Fashion,2,799.0,CASH,Valid,Available,1598.0,92379.0
+C020,Neil D'Souza,"Panaji, Goa",9876543229,Goa,2026-01-23,Home,1,2199.0,CARD,Valid,Available,2199.0,92379.0
+C021,Ritu Jain,"Noida, Uttar Pradesh",9876543230,Uttar Pradesh,2026-01-24,Grocery,6,90.0,UPI,Valid,Available,540.0,92379.0
+C022,Sanjay Rao,"Mysuru, Karnataka",9876543231,Karnataka,2026-01-25,Electronics,1,8999.0,CARD,Valid,Available,8999.0,92379.0
+C023,Farah Ali,"Lucknow, Uttar Pradesh",9876543232,Uttar Pradesh,2026-01-26,Fashion,2,1199.0,CASH,Valid,Available,2398.0,92379.0
+C024,Kunal Mehta,"Surat, Gujarat",9876543233,Gujarat,2026-01-27,Grocery,4,110.0,UPI,Valid,Available,440.0,92379.0
